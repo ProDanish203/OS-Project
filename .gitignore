@@ -4,3 +4,5 @@ server/node_modules
 server/.env
 server/dist
 k8s/server-secret.yaml
+config.bat
+node_modules
